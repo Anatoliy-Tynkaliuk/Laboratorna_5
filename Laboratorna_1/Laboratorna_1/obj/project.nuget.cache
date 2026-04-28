@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "rTjvxhZWqGE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\anato\\source\\repos\\Laboratorna_1\\Laboratorna_1\\Laboratorna_1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\anato\\.nuget\\packages\\system.collections.immutable\\10.0.6\\system.collections.immutable.10.0.6.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Collections.Immutable will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\Users\\anato\\source\\repos\\Laboratorna_1\\Laboratorna_1\\Laboratorna_1.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\anato\\source\\repos\\Laboratorna_1\\Laboratorna_1\\Laboratorna_1.csproj",
+      "libraryId": "System.Collections.Immutable",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
